@@ -64,6 +64,23 @@ Pull, chase, camp and drag on/off states are never saved in a profile. Loading a
 
 Your other characters running this fork appear under Track with a combined rate. The farm guide follows your character's level until you change it. Session shows the change in coin you carry; Plat shows what you earned and where it came from.
 
+### Warnings
+
+Raid warning style alerts: big text near the top of the screen, and timer bars to the right. On by default. It only shows warnings; it never acts on them.
+
+- **Enemy spells:** heals, gates, charm, fear, mez, silence, stun and area spells from anything you are fighting, plus every spell a named casts. The cast bar goes away if the cast is interrupted.
+- **Learned timers:** after a named repeats a spell, a bar shows when to expect the next one. Times are saved, so the bar appears from the first cast next time. They are estimates from what you have seen, not a boss database.
+- **Enrage, rampage and summons** from enemies you are fighting.
+- **You:** charmed, feared, mezzed, silenced, stunned, rooted, low health, or holding aggro in a group when you are not tanking.
+
+Commands:
+
+- `/rgl warn test` shows examples; `/rgl warn move` unlocks the windows so you can drag them, and locks them again
+- `/rgl warn say Move to the door` shows on group and raid members running this fork
+- `/rgl warn pull 10` starts a shared countdown; `/rgl warn pull 0` cancels it
+- `/rgl warn add "rears back" "BREATH - MOVE OUT" 45` makes your own from any chat text, with an optional bar in seconds
+- `/rgl warn list`, `/rgl warn remove 1`, `/rgl warn forget` (clears learned timers)
+
 ## Changes to upstream files
 
-New: `modules/session.lua`, `modules/alerts.lua`, `modules/profiles.lua`, `modules/plat.lua`, `utils/session_chart.lua`, `lib/plat/`, this file. Edited: `utils/modules.lua` (registers the modules), `init.lua` (runs them while paused, start message), `ui/options.lua` (options heading), `README.md` (pointer here).
+New: `modules/session.lua`, `modules/alerts.lua`, `modules/profiles.lua`, `modules/plat.lua`, `modules/warnings.lua`, `utils/session_chart.lua`, `lib/plat/`, `lib/raidwarn/`, this file. Edited: `utils/modules.lua` (registers the modules), `init.lua` (runs them while paused, start message), `ui/options.lua` (options heading), `README.md` (pointer here).

@@ -1,3 +1,5 @@
+> **Modified copy.** This is an enhanced fork of RGMercs, changed 2026-12-30. See [docs/ENHANCEMENTS.md](docs/ENHANCEMENTS.md) for what was added and how to install it.
+
 <p align="center">
 <img width="256" height="379" alt="image" src="https://github.com/user-attachments/assets/d99e3638-b188-4c70-bf37-bd1ad740b7a8" />
 </p>

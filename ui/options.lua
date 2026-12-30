@@ -51,6 +51,7 @@ OptionsUI.Groups                = { --- Add a default of the same name for any k
         Headers = {
             { Name = 'Announcements',   Categories = { "Announcements", }, }, -- group announce stuff-- ui stuff
             { Name = 'Loot(Emu)',       Categories = { "Looting Script", "LNS", "SmartLoot", }, },
+            { Name = 'Enhanced',        Categories = { "Alerts", "Plat", "Profiles", "Session", }, },
             { Name = 'Mercs Internals', Categories = { "Internals", }, },
             { Name = 'Misc',            Categories = { "Misc", "Hello World", }, },                                 -- ??? profit
             { Name = 'Uncategorized',   Categories = { "Uncategorized", },                      CatchAll = true, }, -- settings from custom configs that don't have proper group/header
